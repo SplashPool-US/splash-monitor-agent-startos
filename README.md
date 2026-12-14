@@ -4,6 +4,11 @@
 
 # Splash Monitor Agent on StartOS
 
+> **This is a mirror.** Start9 builds and publishes this package from its copy,
+> [Start9-Community/splash-monitor-agent-startos](https://github.com/Start9-Community/splash-monitor-agent-startos).
+> Changes and issues go there. To install, use the StartOS Marketplace: **Community Beta** registry →
+> **Splash Monitor Agent**.
+
 > Everything not listed in this document should behave the same as upstream Splash Monitor Agent.
 > If a feature, setting, or behavior is not mentioned here, the upstream
 > documentation is accurate and fully applicable — see the Documentation section of
